@@ -26,27 +26,20 @@ O objetivo é praticar:
 #     print("O seu número é negativo")
 
 #B2
- 
 # idade = int(input("Digite a sua idade: "))
-
 # if idade <= 18:
 #     print("Menor de idade")
-
 # else:
 #     print("Maior de idade")
 
 #B3
-
 # num = int(input("Digite um número: "))
-
 # if num % 2 == 0:
 #     print("O seu número é par ")
-
 # else:
 #     print("O seu número é impar")
 
 #B4
-
 # num1 = int(input("Digite o primeiro número: "))
 # num2 = int(input("Digite o segundo número: "))
 
